@@ -191,3 +191,7 @@ Sadece sessiz kal. İçindeki meşaleyi yak. Yapılması gerekeni, kendi doğana
 
 ---
 *Bu külliyat, zihinsel özgürlüğünü ilan eden sessiz bir direnişin, bir başkaldırının ve bir inşa sürecinin ürünüdür.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
